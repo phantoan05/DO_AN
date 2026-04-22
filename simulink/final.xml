@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="04/17/26||21:15:48" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.1.0"/>
+<ModelUnits mass="kilogram" length="meter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="final" uid="final" version="158">
+<AssemblyFile name="final.SLDASM" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="doan2-1" uid="doan2-1" entityUid="doan2*:*Default">
+<Transform>
+<Rotation>0.43121376551745799 0 -0.90224979270058858 0 1 0 0.90224979270058858 0 0.43121376551745799</Rotation>
+<Translation>0.049553220276082305 0.16157315428600599 0.20241259299932568</Translation>
+</Transform>
+</Instance>
+<Instance name="doan5-1" uid="doan5-1" entityUid="doan5*:*Default">
+<Transform>
+<Rotation>0.90173773119782352 0.030393297985789918 -0.43121376551746171 0.033686123545473769 -0.99943246149025944 3.2959746043559335e-16 -0.43096903509960038 -0.014525920179730473 -0.90224979270058647</Rotation>
+<Translation>0.42445922133545033 0.79904604541563784 -0.0011503558844461522</Translation>
+</Transform>
+</Instance>
+<Instance name="doan1-1" uid="doan1-1" grounded="true" entityUid="doan1*:*Default">
+<Transform>
+<Rotation>1 0 0 0 1 0 0 0 1</Rotation>
+<Translation>0.049553220276081111 0.079573154286005962 0.2024125929993251</Translation>
+</Transform>
+</Instance>
+<Instance name="doan4-1" uid="doan4-1" entityUid="doan4*:*Default">
+<Transform>
+<Rotation>-0.89923063430631323 -0.073749269510490864 -0.43121376551744556 -0.081739303358270302 0.9966537444300827 -1.1449174941446927e-15 0.42977081405275791 0.035247112791891494 -0.90224979270059424</Rotation>
+<Translation>0.075410034045569618 0.72971146238642437 0.16511714078414089</Translation>
+</Transform>
+</Instance>
+<Instance name="doan3-2" uid="doan3-2" entityUid="doan3*:*Default">
+<Transform>
+<Rotation>0.36938944090006459 0.82316834814015383 0.43121376551746177 -0.91235083100021686 0.40940928320351216 -3.8857805910289865e-16 -0.17654291864799165 -0.39341823730858877 0.90224979270058692</Rotation>
+<Translation>0.098048756735236359 0.72971146238642415 0.21248525490092296</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Concentric1">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan1-1</Uid>
+</InstancePath>
+<Position>0 0.10199999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan2-1</Uid>
+</InstancePath>
+<Position>0 0.01999999999999999 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident1">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan1-1</Uid>
+</InstancePath>
+<Position>0 0.082000000000000003 0</Position>
+<Axis>0 1 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan2-1</Uid>
+</InstancePath>
+<Position>0 0 0</Position>
+<Axis>0 -1 0</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric9">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan2-1</Uid>
+</InstancePath>
+<Position>0 0.24881551725034229 -0.18270486637103245</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan3-2</Uid>
+</InstancePath>
+<Position>0.34999999999999998 0 -0.037499999999999978</Position>
+<Axis>0 -1.1102230246251565e-16 1.0000000000000004</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident3">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan2-1</Uid>
+</InstancePath>
+<Position>0.01999999999999999 0.2428561192060556 -0.18196390519179731</Position>
+<Axis>1 0 0</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan3-2</Uid>
+</InstancePath>
+<Position>0 0 -0.010000000000000009</Position>
+<Axis>0 1.1102230246251565e-16 -1.0000000000000004</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric10">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan4-1</Uid>
+</InstancePath>
+<Position>0 0 -0.02250000000000002</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan3-2</Uid>
+</InstancePath>
+<Position>0 0 -0.037500000000000033</Position>
+<Axis>0 -1.1102230246251565e-16 1.0000000000000004</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident4">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan4-1</Uid>
+</InstancePath>
+<Position>0 0 -0.042499999999999982</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan3-2</Uid>
+</InstancePath>
+<Position>0 0 -0.010000000000000009</Position>
+<Axis>0 1.1102230246251565e-16 -1.0000000000000004</Axis>
+</ConstraintGeometry>
+</Coincident>
+<Concentric name="Concentric12">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan4-1</Uid>
+</InstancePath>
+<Position>-0.39100000000000001 0.037500000000000089 -0.032500000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>doan5-1</Uid>
+</InstancePath>
+<Position>0 1.1102230246251565e-16 0.031999999999999973</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Coincident6">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan4-1</Uid>
+</InstancePath>
+<Position>-0.39100000000000001 0.037500000000000089 -0.032500000000000001</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>doan5-1</Uid>
+</InstancePath>
+<Position>0 1.1102230246251565e-16 -0.031999999999999973</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="doan1" uid="doan1*:*Default" version="156">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="doan1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>5.8498647809149436</Mass>
+<CenterOfMass>-6.3933059788253652e-05 0.038974173934543027 0</CenterOfMass>
+<Inertia>0.03719216433936734 0.067951888563680077 0.037138108394655388 0 0 1.2219900066600293e-05</Inertia>
+</MassProperties>
+<GeometryFile name="doan1_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Specular r="0.42156862745098039" g="0.40784313725490196" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="doan2" uid="doan2*:*Default" version="158">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="doan2.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.3398433509579477</Mass>
+<CenterOfMass>-6.041928804920329e-05 0.11292154752568377 -0.062996896058720844</CenterOfMass>
+<Inertia>0.037991856111017561 0.018627555274149537 0.023306884123751866 0.015844566411488337 -1.6923315604918512e-05 1.9211557362936403e-05</Inertia>
+</MassProperties>
+<GeometryFile name="doan2_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Specular r="0.42156862745098039" g="0.40784313725490196" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="doan3" uid="doan3*:*Default" version="143">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="doan3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.91584038601737916</Mass>
+<CenterOfMass>0.20201901121816607 0 -0.00084899529834527097</CenterOfMass>
+<Inertia>0.00060259180796447633 0.016247702671979378 0.016691475829867398 0 -2.1008474969686838e-05 0</Inertia>
+</MassProperties>
+<GeometryFile name="doan3_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Specular r="0.42156862745098039" g="0.40784313725490196" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="doan4" uid="doan4*:*Default" version="175">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="doan4.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>2.8887523788388103</Mass>
+<CenterOfMass>-0.17366752318438808 0.034112347369267382 0.00015905139532563833</CenterOfMass>
+<Inertia>0.0039007687380078213 0.060429533567750854 0.061230204091330245 1.5673004094542146e-05 -7.9793307945057176e-05 0.0016995436574919272</Inertia>
+</MassProperties>
+<GeometryFile name="doan4_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Specular r="0.42156862745098039" g="0.40784313725490196" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="doan5" uid="doan5*:*Default" version="201">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="doan5.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.43497474009550036</Mass>
+<CenterOfMass>0.061409154238386256 -1.2310671470649453e-09 0</CenterOfMass>
+<Inertia>0.00031287315366622804 0.0006176292160600188 0.00060985133482270343 -9.923080400478194e-14 0 -6.8463650402903591e-13</Inertia>
+</MassProperties>
+<GeometryFile name="doan5_Default_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Diffuse r="0.84313725490196079" g="0.81568627450980391" b="0.75294117647058822" a="1"/>
+<Specular r="0.42156862745098039" g="0.40784313725490196" b="0.37647058823529411" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
